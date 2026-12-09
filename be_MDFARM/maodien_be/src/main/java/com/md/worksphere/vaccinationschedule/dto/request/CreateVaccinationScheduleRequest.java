@@ -1,0 +1,22 @@
+package com.md.worksphere.vaccinationschedule.dto.request;
+
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.util.UUID;
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class CreateVaccinationScheduleRequest {
+    @NotNull(message = "Pen id is required")
+    private UUID penId;
+
+    @NotNull(message = "Employee id is required")
+    private UUID employeeId;
+}

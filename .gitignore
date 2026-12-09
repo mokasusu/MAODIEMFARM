@@ -1,0 +1,34 @@
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+
+# Node.js and Next.js
+node_modules/
+.next/
+.turbo/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Java and Gradle build output
+.gradle/
+**/build/
+**/target/
+**/bin/
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.pid.lock
+
+# IDE and operating system files
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db

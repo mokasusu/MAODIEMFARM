@@ -1,0 +1,19 @@
+package com.md.worksphere.pigletherd.mapper;
+
+import com.md.worksphere.pigletherd.domain.PigletHerd;
+import com.md.worksphere.pigletherd.dto.response.PigletHerdResponse;
+import org.mapstruct.Mapper;
+import org.mapstruct.Mapping;
+import org.mapstruct.MappingConstants;
+
+@Mapper(componentModel = MappingConstants.ComponentModel.SPRING)
+public interface PigletHerdMapper {
+
+    @Mapping(target = "motherId", source = "mother.id")
+    @Mapping(target = "motherEarTag", source = "mother.earTag")
+    @Mapping(target = "motherBreed", source = "mother.species")
+    @Mapping(target = "fatherId", source = "father.id")
+    @Mapping(target = "fatherEarTag", source = "father.earTag")
+    @Mapping(target = "fatherBreed", source = "father.species")
+    PigletHerdResponse toResponse(PigletHerd pigletHerd);
+}
